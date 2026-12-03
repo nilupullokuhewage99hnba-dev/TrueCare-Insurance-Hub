@@ -1,0 +1,25 @@
+{
+  "name": "TrueCare with Nilupul",
+  "short_name": "TrueCare",
+  "description": "HNB Life Client Portal, Protection & Savings Plans, Special Offers, and Referral Rewards by Nilupul Lokuhewage.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B2545",
+  "theme_color": "#0B2545",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/5h6kSRTc/IMG-20261120-WA0000.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/5h6kSRTc/IMG-20261120-WA0000.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
